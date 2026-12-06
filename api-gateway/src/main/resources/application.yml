@@ -13,7 +13,7 @@ spring:
         cors-configurations:
           '[/**]':
             allowedOrigins:
-              - "http://localhost:63883"
+              - "${FRONTEND_URL:http://localhost:63883}"
             allowedMethods:
               - GET
               - POST
