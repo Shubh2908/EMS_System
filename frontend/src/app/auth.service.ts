@@ -30,7 +30,7 @@ export interface AuthResponse {
 })
 export class AuthService {
 
-  private readonly baseUrl = 'http://localhost:8081/api/auth';
+  private readonly baseUrl = 'https://ems-api-gateway.onrender.com/api/auth';
 
   private currentUserSubject =
     new BehaviorSubject<AuthUser | null>(this.getStoredUser());
